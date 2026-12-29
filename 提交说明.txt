@@ -1,0 +1,35 @@
+提交前请按下面顺序检查和补充。
+
+一、必须补充的真实材料
+1. 官方示例运行截图：运行 official_demo.py 后生成的检测图片。
+2. 车辆计数截图：运行 vehicle_counter.py 后显示检测框、计数线和统计数字的画面。
+3. 终端截图：显示总车辆数、分类数量、结果视频和 CSV 路径的命令行窗口。
+4. CSV 截图：打开 output/count_result.csv 后的统计表格。
+5. 结果视频：output/count_result.mp4。
+6. GitHub 仓库地址：创建仓库并推送后填写。
+
+二、必须修改的内容
+1. 实验报告中的操作系统、Python 版本、Ultralytics 版本、OpenCV 版本。
+2. 实验报告中的实际车辆数量、视频时长、FPS 和运行结果。
+3. README 中的 GitHub 仓库地址。
+4. 如果测试视频不是 test.mp4，需要修改 vehicle_counter.py 中的 VIDEO_PATH。
+5. 如果计数线位置不合适，需要修改 COUNT_LINE。
+
+三、建议运行命令
+conda create -n yolo_env python=3.10 -y
+conda activate yolo_env
+pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
+python official_demo.py
+python vehicle_counter.py
+
+四、GitHub 上传命令
+git init
+git add .
+git commit -m "完成基于YOLO的车辆自动计数系统"
+git branch -M main
+git remote add origin https://github.com/你的用户名/vehicle-counting-yolo.git
+git push -u origin main
+
+注意：
+模型权重、测试视频和结果视频已经在 .gitignore 中排除，不会上传到 GitHub。
+如果老师要求提交结果视频，需要单独上传或通过网盘提交。
